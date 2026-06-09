@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/settlements/summary?groupBy=week&size=1
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  groupBy: week
+  size: "1"
+auth:
+  type: noauth
+order: 4000

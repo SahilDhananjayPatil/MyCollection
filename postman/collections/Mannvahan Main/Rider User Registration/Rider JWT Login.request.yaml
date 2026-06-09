@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/rider/login/jwt"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImpheWVzaHBhd2FyMzYzQGdtYWlsLmNvbSIsImV4cCI6MTc0MjM5Mzc4NiwiaWF0IjoxNzQyMzA3Mzg2fQ.nING74GsdLjcj1BsQMjElvzGf9hS6S_CXsM759I2V7g
+order: 4000

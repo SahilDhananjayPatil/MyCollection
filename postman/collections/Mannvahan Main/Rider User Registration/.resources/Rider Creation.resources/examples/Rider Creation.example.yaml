@@ -1,0 +1,38 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/riders
+  method: POST
+  headers:
+    Authorization: "{{USER_TOKEN}}"
+  body:
+    type: json
+    content: |-
+      {
+        "riderProfileId": "913ed67b-6088-4bad-9d4e-b4d852a6d96d"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxYmYzZmU1NC0zZTYzLTRlMTctYTlhZi0xMzAwMjc0Y2Y4YjAiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiIxYmYzZmU1NC0zZTYzLTRlMTctYTlhZi0xMzAwMjc0Y2Y4YjAiLCJlbnRpdHlUeXBlIjoiUklERVIiLCJlbnRpdHlJZCI6IjQzYWZlMGRmLThjM2ItNDM2My04YzNlLTQzNDYzZDM3OWE5NSJ9LCJpYXQiOjE3NDQzNTA1MTIsImV4cCI6MTc0Njk0MjUxMn0.W_RfTv3S4TpLOUIW9SKfW0qTLj1YBmN4ehjDEZR34no
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Fri, 11 Apr 2025 05:48:32 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "id": "43afe0df-8c3b-4363-8c3e-43463d379a95",
+          "riderProfileId": "913ed67b-6088-4bad-9d4e-b4d852a6d96d",
+          "rating": 0,
+          "badge": null,
+          "totalRides": 0,
+          "totalDistance": 0,
+          "totalDuration": 0,
+          "totalSpent": 0,
+          "createdAtIST": "2025-04-11T11:18:32.898659",
+          "updatedAtIST": "2025-04-11T11:18:32.898659"
+      }
+order: 1000

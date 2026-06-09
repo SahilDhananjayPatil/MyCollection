@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/drivers/cdb41143-338b-4f00-a364-3601f1b5de7b/unsettled-settlements
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 6000

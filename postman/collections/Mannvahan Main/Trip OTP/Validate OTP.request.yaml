@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/trip_otp/c2a9eff9-f571-49ed-b290-fe1aadf7e8ab/validate?otp=8973
+method: POST
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+queryParams:
+  otp: "8973"
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+order: 2000

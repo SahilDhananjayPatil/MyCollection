@@ -1,0 +1,84 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/trip_requests_new
+  method: POST
+  headers:
+    Authorization: "{{RIDER_TOKEN}}"
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "startAddress": {
+              "shortName": "Kalika Mata Mandir",
+              "geoLocation": {
+                  "lat": 20.918876688414926,
+                  "lng":  74.75512973052511
+              }
+          },
+          "endAddress": {
+              "shortName": "addhar nagar",
+              "geoLocation": {
+                  "lat": 20.906394036221187,
+                  "lng":  74.76976678092302
+              }
+          },
+          "vehicleType": "AUTO"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Sat, 22 Mar 2025 10:04:32 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "createdAt": "2025-03-22T10:04:32.137051",
+          "updatedAt": "2025-03-22T10:04:32.273581",
+          "createdBy": null,
+          "updatedBy": null,
+          "id": "834fd70e-1c64-415c-b893-516d268bc86b",
+          "startAddress": {
+              "shortName": "Kalika Mata Mandir",
+              "geoLocation": {
+                  "lat": 20.918876688414926,
+                  "lng": 74.75512973052511
+              }
+          },
+          "endAddress": {
+              "shortName": "addhar nagar",
+              "geoLocation": {
+                  "lat": 20.906394036221187,
+                  "lng": 74.76976678092302
+              }
+          },
+          "vehicleType": "AUTO",
+          "gmapEncodedPolyline": "yut~BgsggMpATf@aEhB?nBJb@uEN_Aj@{B`A{Cr@yB`@cB@IfDdAv@V`F^xBFnI`@`@{DLm@LOlEgD`@{DJ}AR{EPeINkBT_B@URmARk@Tm@TsCzBNnA?lJPH?B_CEiF{@@",
+          "estimatedDistance": 2774,
+          "estimatedTime": 457,
+          "estimatedFirstMile": 1000,
+          "fareEstimateNew": [
+              {
+                  "createdAt": "2025-03-22T10:04:32.266035",
+                  "updatedAt": "2025-03-22T10:04:32.266035",
+                  "createdBy": null,
+                  "updatedBy": null,
+                  "id": "9c2a04bb-f109-428f-b3d7-fe49e4350688",
+                  "vehicleType": "AUTO",
+                  "distanceFare": 4161,
+                  "timeFare": 761,
+                  "firstMileFare": 1800,
+                  "commission": 0,
+                  "discount": 0,
+                  "minEstimatedFare": 6722,
+                  "maxEstimatedFare": 7394,
+                  "trip_request_id": "834fd70e-1c64-415c-b893-516d268bc86b"
+              }
+          ]
+      }
+order: 1000

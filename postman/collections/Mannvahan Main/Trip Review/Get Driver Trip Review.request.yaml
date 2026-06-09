@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/trips_new/review/trip/aee41dd0-cfd5-4cc2-bd71-958330251228
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+
+        "tripId": "aee41dd0-cfd5-4cc2-bd71-958330251228",
+        "rating": 5,
+        "comment": "all good",
+        "tags": "['good communication']"
+    }
+auth:
+  type: noauth
+order: 3000

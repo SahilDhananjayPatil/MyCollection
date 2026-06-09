@@ -1,0 +1,31 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "status": "cancelled"
+    }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status case sensitivity check\", function () {\r
+
+      \    pm.response.to.have.status(200); // depends on API design\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response should handle status format correctly\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.status || jsonData.message).to.exist;\r
+
+      });"
+    language: text/javascript
+order: 6000

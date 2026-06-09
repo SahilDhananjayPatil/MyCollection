@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/riders"
+method: POST
+headers:
+  Authorization: "{{USER_TOKEN}}"
+body:
+  type: json
+  content: |-
+    {
+      "riderProfileId": "913ed67b-6088-4bad-9d4e-b4d852a6d96d"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2MTA1M2E2My0zOGU0LTQ5OWMtYmY2Mi0yYjgwNGVkNzE3YWUiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiI2MTA1M2E2My0zOGU0LTQ5OWMtYmY2Mi0yYjgwNGVkNzE3YWUiLCJlbnRpdHlUeXBlIjoiR1VFU1QiLCJlbnRpdHlJZCI6bnVsbH0sImlhdCI6MTc3Nzk3OTkxMCwiZXhwIjoxNzgwNTcxOTEwfQ.CDQLtBUYqlx_wredHuLFwfOtHwtJtJXNifND3Bol2gs
+examples: ./.resources/Rider Creation.resources/examples
+order: 3000

@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/rider_profile"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "name": "John",
+      "email": "john.doe@example.com",
+      "contactNumber": "1234567890",
+      "dateOfBirth": "1990-10-10",
+      "gender": "MALE"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2MTA1M2E2My0zOGU0LTQ5OWMtYmY2Mi0yYjgwNGVkNzE3YWUiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiI2MTA1M2E2My0zOGU0LTQ5OWMtYmY2Mi0yYjgwNGVkNzE3YWUiLCJlbnRpdHlUeXBlIjoiR1VFU1QiLCJlbnRpdHlJZCI6bnVsbH0sImlhdCI6MTc3Nzk3OTkxMCwiZXhwIjoxNzgwNTcxOTEwfQ.CDQLtBUYqlx_wredHuLFwfOtHwtJtJXNifND3Bol2gs
+order: 2000

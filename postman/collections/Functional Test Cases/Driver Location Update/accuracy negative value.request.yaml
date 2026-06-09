@@ -1,0 +1,39 @@
+$kind: http-request
+url: "{{baseUrl}}/driver/location/update"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+body:
+  type: json
+  content: |-
+    {
+        "lat": 20.918876688414926,
+        "lng": 74.75512973052511,
+         "accuracy": -8.5,
+        "tripId": null
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Negative accuracy should be rejected\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should mention invalid accuracy range\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.satisfy(function (text) {\r
+
+      \        return text.includes(\"accuracy\") && (text.includes(\"invalid\") || text.includes(\"range\"));\r
+
+      \    });\r
+
+      });"
+    language: text/javascript
+order: 11000

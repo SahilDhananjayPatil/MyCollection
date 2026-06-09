@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/rider_profile
+method: PATCH
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+body:
+  type: json
+  content: '{"name": "JP", "contactNumber": "8793672680", "dateOfBirth": "1990-10-03", "active": false, "gender": "MALE"}'
+auth:
+  type: noauth
+order: 3000

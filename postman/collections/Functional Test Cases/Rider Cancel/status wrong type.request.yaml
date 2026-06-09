@@ -1,0 +1,35 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "status": 1234
+    }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Wrong type status should fail\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should reject non-string status\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.satisfy(function (text) {\r
+
+      \        return text.includes(\"type\") || text.includes(\"string\") || text.includes(\"invalid\");\r
+
+      \    });\r
+
+      });"
+    language: text/javascript
+order: 4000

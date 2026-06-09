@@ -1,0 +1,21 @@
+$kind: http-request
+description: |-
+  Generated from cURL: curl -X POST http://localhost:8080/api/location/add \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjNTE3M2ViZC02MWE5LTQxZjAtODI3OS02N2Q0OTlmMGUwNmQifQ.tniilT4BpOIP_mfGs7sMsEIuV4wsJcV1ZeA3rkdDLz0" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "New Location",
+    "latitude": 12.9715987,
+    "longitude": 77.594566
+  }'
+url: http://localhost:8080/api/v1/online-drivers/nearby?vehicleType=AUTO&radius=3.0&latitude=20.917482802885065&longitude=74.7555685043335
+method: GET
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+queryParams:
+  vehicleType: AUTO
+  radius: "3.0"
+  latitude: "20.917482802885065"
+  longitude: "74.7555685043335"
+order: 1000

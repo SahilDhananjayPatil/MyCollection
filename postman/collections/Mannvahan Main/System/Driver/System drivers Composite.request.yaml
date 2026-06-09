@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/drivers/composite?page=0&size=10&status=AVAILABLE&active=true
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  page: "0"
+  size: "10"
+  status: AVAILABLE
+  active: "true"
+auth:
+  type: noauth
+order: 1000

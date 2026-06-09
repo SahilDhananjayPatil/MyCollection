@@ -1,0 +1,35 @@
+$kind: http-request
+url: "{{baseUrl}}/driver/location/update"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+body:
+  type: json
+  content: |-
+    {
+        "lat": 20.918876688414926,
+        "lng": 74.75512973052511,
+         "accuracy": null,
+        "tripId": null
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Should return 400 for null accuracy\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response should mention accuracy error\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.include(\"accuracy\");\r
+
+      });"
+    language: text/javascript
+order: 7000

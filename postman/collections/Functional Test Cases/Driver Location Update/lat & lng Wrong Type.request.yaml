@@ -1,0 +1,43 @@
+$kind: http-request
+url: "{{baseUrl}}/driver/location/update"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+body:
+  type: json
+  content: |-
+    {
+        "lat": "20.91",
+        "lng": "74.75",
+         "accuracy": 8.5,
+        "tripId": null
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Wrong data type should be rejected\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should reject string type for lat/lng\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    var msg = jsonData.message.toLowerCase();\r
+
+      \r
+
+      \    pm.expect(msg).to.satisfy(function (text) {\r
+
+      \        return text.includes(\"type\") || text.includes(\"number\") || text.includes(\"invalid\");\r
+
+      \    });\r
+
+      });"
+    language: text/javascript
+order: 4000

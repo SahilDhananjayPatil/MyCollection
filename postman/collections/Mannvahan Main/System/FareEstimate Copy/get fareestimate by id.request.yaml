@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/fare_estimates/444e2934-88d7-482c-ae22-fefd688c47b0
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 1000

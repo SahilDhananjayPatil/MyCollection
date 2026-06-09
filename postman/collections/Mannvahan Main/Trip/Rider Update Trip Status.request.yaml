@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/trips_new/d588a9c2-a802-4977-b0a3-1b88080b517a/status
+method: PUT
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "status": "CANCELLED"
+    }
+order: 9000

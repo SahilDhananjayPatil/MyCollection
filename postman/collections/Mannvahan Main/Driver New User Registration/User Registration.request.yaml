@@ -1,0 +1,17 @@
+$kind: http-request
+url: https://{{HOST}}/v1/auth/register
+method: POST
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+body:
+  type: json
+  content: |-
+    {
+        "registeredEmail": "hitenchawada@gmail.com"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: ""
+examples: ./.resources/User Registration.resources/examples
+order: 1000

@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/settlements/summary?groupBy=driver
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  groupBy: driver
+auth:
+  type: noauth
+order: 3000

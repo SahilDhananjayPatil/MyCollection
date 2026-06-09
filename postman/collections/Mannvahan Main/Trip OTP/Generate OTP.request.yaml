@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/trip_otp
+method: POST
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{RIDER_TOKEN}}"
+order: 1000

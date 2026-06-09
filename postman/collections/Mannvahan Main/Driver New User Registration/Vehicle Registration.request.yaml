@@ -1,0 +1,20 @@
+$kind: http-request
+url: https://{{HOST}}/v1/vehicles
+method: POST
+headers:
+  Authorization: "{{USER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "licensePlate": "MH18BF4643",
+      "brandName": "Bajaj",
+      "model": "Avenger",
+      "manufacturedYear": 2016,
+      "vehicleType": "BIKE"
+    }
+auth:
+  type: noauth
+examples: ./.resources/Vehicle Registration.resources/examples
+order: 4000

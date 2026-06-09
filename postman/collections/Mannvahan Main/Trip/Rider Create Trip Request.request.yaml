@@ -1,0 +1,41 @@
+$kind: http-request
+description: |-
+  Generated from cURL: curl -X POST http://localhost:8080/api/location/add \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjNTE3M2ViZC02MWE5LTQxZjAtODI3OS02N2Q0OTlmMGUwNmQifQ.tniilT4BpOIP_mfGs7sMsEIuV4wsJcV1ZeA3rkdDLz0" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "New Location",
+    "latitude": 12.9715987,
+    "longitude": 77.594566
+  }'
+url: "{{baseUrl}}/trip_requests_new"
+method: POST
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+        "startAddress": {
+            "shortName": "Kalika Mata Mandir",
+            "geoLocation": {
+                "lat": 20.906394036221187,
+                "lng": 74.76976678092302
+            }
+        },
+        "endAddress": {
+            "shortName": "addhar nagar",
+            "geoLocation": {
+                "lat": 20.918876688414926,
+                "lng": 74.75512973052511
+            }
+        },
+        "vehicleType": "AUTO"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{RIDER_TOKEN}}"
+examples: ./.resources/Rider Create Trip Request.resources/examples
+order: 4000

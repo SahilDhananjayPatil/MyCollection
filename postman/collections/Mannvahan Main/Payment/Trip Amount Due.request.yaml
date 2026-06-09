@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/trips_new/8c0c6672-0252-4aec-aa37-f13ec5664608/amount_due
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+order: 2000

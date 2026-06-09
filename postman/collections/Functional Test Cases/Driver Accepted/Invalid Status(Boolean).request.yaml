@@ -1,0 +1,37 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        // "status": "ACCEPTED"
+        // "status": "PICKED"
+        // "status": "DROPPED"
+        "status": true
+    }
+scripts:
+  - type: beforeRequest
+    code: "setTimeout(() => {\r\n}, 10000);"
+    language: text/javascript
+  - type: afterResponse
+    code: "pm.test(\"Invalid data type: status as boolean should fail\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should show validation error for invalid status type (boolean)\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.include(\"status\");\r
+
+      });"
+    language: text/javascript
+order: 6000

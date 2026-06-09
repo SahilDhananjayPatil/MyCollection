@@ -1,0 +1,29 @@
+$kind: http-request
+description: |-
+  Generated from cURL: curl -X POST http://localhost:8080/api/location/add \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjNTE3M2ViZC02MWE5LTQxZjAtODI3OS02N2Q0OTlmMGUwNmQifQ.tniilT4BpOIP_mfGs7sMsEIuV4wsJcV1ZeA3rkdDLz0" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "New Location",
+    "latitude": 12.9715987,
+    "longitude": 77.594566
+  }'
+url: "{{baseUrl}}/trips_new"
+method: POST
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "fareEstimateNew": {
+            "id": "81e8ddb1-e337-4fdd-8bc4-465aed6a764c"
+        }
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{RIDER_TOKEN}}"
+examples: ./.resources/Rider Create Trip.resources/examples
+order: 8000

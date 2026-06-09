@@ -1,0 +1,42 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        // "status": "ACCEPTED"
+        // "status": "PICKED"
+        // "status": "DROPPED"
+        "status": "ACCEPTED",
+        "locationContext": {
+          "location": {
+            "lat": 20.9063,
+            "lng": 74.7698
+          },
+          "capturedAt": 1743065400000,
+          "accuracy": 10.5
+        }
+      }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Invalid transition: ACCEPTED should not be allowed for ARRIVED API\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should show business rule violation for invalid status transition\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.include(\"status\");\r
+
+      });"
+    language: text/javascript
+order: 2000

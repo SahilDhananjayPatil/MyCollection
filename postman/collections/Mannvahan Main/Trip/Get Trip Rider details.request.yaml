@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/trips_new/6ccaeabc-39b8-4e98-8e5a-05dcdc969aee/rider_profile
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+order: 13000

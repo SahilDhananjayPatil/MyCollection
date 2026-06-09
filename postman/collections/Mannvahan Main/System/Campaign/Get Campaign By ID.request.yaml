@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/campaigns/3ccb21cc-8bbd-4b35-955d-eaf38db868d4
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  Content-Type: application/json
+auth:
+  type: noauth
+order: 3000

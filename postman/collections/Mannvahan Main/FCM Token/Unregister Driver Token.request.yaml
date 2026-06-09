@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/device/token/driver/unregister?deviceId=aabbcc1122das
+method: DELETE
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+queryParams:
+  deviceId: aabbcc1122das
+auth:
+  type: noauth
+order: 4000

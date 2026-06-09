@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/trips/4d99ceee-8105-467d-bb55-1870c4642bee
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 3000

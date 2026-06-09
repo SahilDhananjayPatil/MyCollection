@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/in-app-messages/read-all
+method: PATCH
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+auth:
+  type: noauth
+order: 2000

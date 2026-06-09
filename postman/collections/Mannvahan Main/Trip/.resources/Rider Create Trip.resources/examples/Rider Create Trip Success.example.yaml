@@ -1,0 +1,113 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/trips_new
+  method: POST
+  headers:
+    Authorization: "{{RIDER_TOKEN}}"
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+          "fareEstimateNew": {
+              "id": "3be23311-0b4a-47ca-87af-af863a8c500a"
+          }
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Tue, 22 Apr 2025 09:54:07 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "success": true,
+          "statusCode": 201,
+          "data": {
+              "id": "d588a9c2-a802-4977-b0a3-1b88080b517a",
+              "tripRequestNew": {
+                  "id": "3cbd8109-dda3-4797-b96e-3238383b200a",
+                  "startAddress": {
+                      "shortName": "Kalika Mata Mandir",
+                      "geoLocation": {
+                          "lat": 20.906394036221187,
+                          "lng": 74.76976678092302
+                      }
+                  },
+                  "endAddress": {
+                      "shortName": "addhar nagar",
+                      "geoLocation": {
+                          "lat": 20.918876688414926,
+                          "lng": 74.75512973052511
+                      }
+                  },
+                  "vehicleType": "AUTO",
+                  "gmapEncodedPolyline": "}gr~BwmjgMz@A@hFA~BkKSy@@{BOUrCc@fAOl@Ip@ATU~AOpBS~IQzDK|Aa@zDwErDK^M~@[~C}AKoFU{BKaFa@gAa@wC}@i@xBmB~Fk@zBO~@c@tEoBKiB?g@`EqAU",
+                  "estimatedDistance": 2775,
+                  "estimatedTime": 442,
+                  "estimatedFirstMile": 1000,
+                  "fareEstimatesNew": [
+                      {
+                          "id": "3be23311-0b4a-47ca-87af-af863a8c500a",
+                          "vehicleType": "AUTO",
+                          "distanceFare": 4162,
+                          "timeFare": 552,
+                          "firstMileFare": 1800,
+                          "discount": 0,
+                          "minEstimatedFare": 7014,
+                          "maxEstimatedFare": 7715,
+                          "createdAtIST": "2025-04-22T15:22:44.422903",
+                          "updatedAtIST": "2025-04-22T15:22:44.422903",
+                          "trip_request_id": "3cbd8109-dda3-4797-b96e-3238383b200a"
+                      }
+                  ],
+                  "createdAtIST": "2025-04-22T15:22:44.410563",
+                  "updatedAtIST": "2025-04-22T15:22:44.423569"
+              },
+              "fareEstimateNew": {
+                  "id": "3be23311-0b4a-47ca-87af-af863a8c500a",
+                  "vehicleType": "AUTO",
+                  "distanceFare": 4162,
+                  "timeFare": 552,
+                  "firstMileFare": 1800,
+                  "discount": 0,
+                  "minEstimatedFare": 7014,
+                  "maxEstimatedFare": 7715,
+                  "createdAtIST": "2025-04-22T15:22:44.422903",
+                  "updatedAtIST": "2025-04-22T15:22:44.422903",
+                  "trip_request_id": "3cbd8109-dda3-4797-b96e-3238383b200a"
+              },
+              "rider": {
+                  "id": "102f3c12-8659-4b51-adf6-57e4a981fe9e",
+                  "riderProfileId": "76e66dcd-9252-40e0-b48f-634c4090c3bd",
+                  "rating": 0,
+                  "badge": null,
+                  "totalRides": 0,
+                  "totalDistance": 0,
+                  "totalDuration": 0,
+                  "totalSpent": 0,
+                  "createdAtIST": "2025-04-22T14:31:34.32525",
+                  "updatedAtIST": "2025-04-22T14:31:34.32525"
+              },
+              "driver": null,
+              "tripFare": null,
+              "tripPayment": null,
+              "status": "REQUESTED",
+              "driverStartAddress": null,
+              "pickedTime": null,
+              "droppedTime": null,
+              "actualTime": 0,
+              "actualFirstMile": 0,
+              "active": true,
+              "createdAtIST": "2025-04-22T15:24:07.841018",
+              "updatedAtIST": "2025-04-22T15:24:07.841018"
+          },
+          "error": null,
+          "timestamp": "2025-04-22T09:54:07.848469Z"
+      }
+order: 1000

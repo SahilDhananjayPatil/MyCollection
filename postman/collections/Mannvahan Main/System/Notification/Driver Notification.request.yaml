@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/notifications/driver/68731d9f-6af1-4b56-901d-40fdc63de7b6/update-live-location
+method: POST
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 1000

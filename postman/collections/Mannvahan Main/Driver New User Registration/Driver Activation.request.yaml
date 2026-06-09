@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/drivers_new/5be423d4-eb88-4661-9bd0-cbf7ad3f828a/activate
+method: PUT
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJiZDE2OTMxOC0zMjcyLTQ3MmQtODk0Ni1iNzNlODg3ZjhkYzQiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiJiZDE2OTMxOC0zMjcyLTQ3MmQtODk0Ni1iNzNlODg3ZjhkYzQiLCJlbnRpdHlUeXBlIjpudWxsLCJlbnRpdHlJZCI6bnVsbH0sImlhdCI6MTc0Mjg5NDUwOSwiZXhwIjoxNzQ1NDg2NTA5fQ.GbDrexW3c7ZTDrQyK9_ZgxTD_YZZPewXBqBXFRNap2o
+order: 6000

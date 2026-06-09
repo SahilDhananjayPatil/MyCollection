@@ -1,0 +1,33 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/drivers_new
+  method: POST
+  body:
+    type: json
+    content: |-
+      {
+          "vehicleId": "871f75e3-9959-4e53-adea-6e596644c256",
+          "driverProfileId": "70719862-6493-4e1f-9e0c-2ea024713c39"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI5Mzk1ZTNiNy0xNWRkLTRjOGUtODUwNS0xZmFiMTNlN2E1ZGQiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiI5Mzk1ZTNiNy0xNWRkLTRjOGUtODUwNS0xZmFiMTNlN2E1ZGQiLCJlbnRpdHlUeXBlIjoiRFJJVkVSIiwiZW50aXR5SWQiOiI1NTg5MWE2My03MGUxLTRhZDQtOTU2OC04OTFlZGJlODVhNjkifSwiaWF0IjoxNzQyOTAxODgxLCJleHAiOjE3NDU0OTM4ODF9.S3WLdN_FOuOyvlfTdxc8AVQobgsCKx5zTBnHpnlAf30
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Tue, 25 Mar 2025 11:24:41 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "id": "55891a63-70e1-4ad4-9568-891edbe85a69",
+          "driverProfileId": "70719862-6493-4e1f-9e0c-2ea024713c39",
+          "vehicleId": "871f75e3-9959-4e53-adea-6e596644c256",
+          "status": "UNAVAILABLE",
+          "location": null,
+          "active": false
+      }
+order: 1000

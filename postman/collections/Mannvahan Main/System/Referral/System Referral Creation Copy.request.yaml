@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/referrals/by-owner?ownerType=DRIVER&ownerId=cdb41143-338b-4f00-a364-3601f1b5de7b
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  ownerType: DRIVER
+  ownerId: cdb41143-338b-4f00-a364-3601f1b5de7b
+body:
+  type: json
+  content: |-
+    {
+        "ownerType": "DRIVER",
+        "ownerId": "cdb41143-338b-4f00-a364-3601f1b5de7b"
+    }
+auth:
+  type: noauth
+order: 2000

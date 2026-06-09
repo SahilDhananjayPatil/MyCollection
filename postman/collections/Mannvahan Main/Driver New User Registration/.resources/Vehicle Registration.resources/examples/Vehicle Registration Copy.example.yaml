@@ -1,0 +1,39 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/vehicles
+  method: POST
+  headers:
+    Authorization: "{{SYSTEM_TOKEN}}"
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "licensePlate": "ABC124",
+        "brandName": "Toyota",
+        "model": "Corolla",
+        "manufacturedYear": 2020,
+        "vehicleType": "CAR"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Tue, 25 Mar 2025 11:18:34 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "id": "871f75e3-9959-4e53-adea-6e596644c256",
+          "userId": "9395e3b7-15dd-4c8e-8505-1fab13e7a5dd",
+          "licensePlate": "ABC124",
+          "brandName": "Toyota",
+          "model": "Corolla",
+          "manufacturedYear": 2020,
+          "vehicleType": "CAR"
+      }
+order: 2000

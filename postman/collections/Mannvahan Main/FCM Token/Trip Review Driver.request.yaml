@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/device/token/driver/register
+method: POST
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "fcmToken": "eXx0443fdfsd11fdfdfdfd",
+      "deviceId": "aabbcc1122das",
+      "platform": "ANDROID"
+    }
+auth:
+  type: noauth
+order: 2000

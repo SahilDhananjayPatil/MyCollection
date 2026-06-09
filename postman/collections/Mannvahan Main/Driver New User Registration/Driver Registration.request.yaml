@@ -1,0 +1,16 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/drivers_new
+method: POST
+headers:
+  Authorization: "{{USER_TOKEN}}"
+body:
+  type: json
+  content: |-
+    {
+      "vehicleId": "1e508f85-49bc-4d0c-a08d-04c5b3d42978",
+      "driverProfileId": "9265eb93-fa08-4627-81fb-7ff0abf9a0ff"
+    }
+auth:
+  type: noauth
+examples: ./.resources/Driver Registration.resources/examples
+order: 5000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/driver/settlement
+method: POST
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "week": 13
+    }
+order: 2000

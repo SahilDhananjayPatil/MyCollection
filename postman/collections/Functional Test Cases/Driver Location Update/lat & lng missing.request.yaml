@@ -1,0 +1,41 @@
+$kind: http-request
+url: "{{baseUrl}}/driver/location/update"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+body:
+  type: json
+  content: |-
+    {
+         "accuracy": 8.5,
+        "tripId": null
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code should be 400\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response should mention lat or lng validation error\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    var msg = jsonData.message.toLowerCase();\r
+
+      \r
+
+      \    pm.expect(\r
+
+      \        msg.includes(\"lat\") || msg.includes(\"lng\")\r
+
+      \    ).to.be.true;\r
+
+      });"
+    language: text/javascript
+order: 2000

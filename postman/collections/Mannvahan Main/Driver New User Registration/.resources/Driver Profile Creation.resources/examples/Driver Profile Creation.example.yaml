@@ -1,0 +1,44 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/driver_profile
+  method: POST
+  body:
+    type: json
+    content: |-
+      {
+        "name": "John Doe",
+        "contactNumber": "1234567890",
+        "gender": "MALE",
+        "dateOfBirth": "01-01-1980",
+        "profilePhoto": "http://example.com/photo.jpg",
+        "permanentAddress": "123 Main St, Anytown, USA",
+        "rating": 4.5,
+        "active": true
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Tue, 25 Mar 2025 10:45:09 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "id": "70719862-6493-4e1f-9e0c-2ea024713c39",
+          "name": "John Doe",
+          "contactNumber": "1234567890",
+          "gender": "MALE",
+          "dateOfBirth": "01-01-1980",
+          "profilePhoto": "http://example.com/photo.jpg",
+          "permanentAddress": "123 Main St, Anytown, USA",
+          "rating": 4.5,
+          "userId": "9395e3b7-15dd-4c8e-8505-1fab13e7a5dd",
+          "active": true,
+          "createdAtIST": "2025-03-25T16:15:09.342919",
+          "updatedAtIST": "2025-03-25T16:15:09.342919"
+      }
+order: 1000

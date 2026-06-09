@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/trips?date=2025-07-09
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  date: 2025-07-09
+auth:
+  type: noauth
+order: 4000

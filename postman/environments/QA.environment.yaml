@@ -1,0 +1,45 @@
+owner: "52790184"
+team: "13902904"
+lastUpdatedBy: "52790184"
+lastRevision: 1780310384000
+name: QA
+color: null
+values:
+  - key: baseUrl
+    value: http://192.168.1.5:8080/api/v1
+    enabled: true
+  - key: cDriver_Token
+    value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2NjRlYTRhNy1lZTVkLTRjNjktYjVjNy0xNzlhNzNhODIzYjIiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiI2NjRlYTRhNy1lZTVkLTRjNjktYjVjNy0xNzlhNzNhODIzYjIiLCJlbnRpdHlUeXBlIjoiRFJJVkVSIiwiZW50aXR5SWQiOiI0MGYyNzlmOC05M2U3LTRlN2MtYTIwZC1jOGY5YjU3YjQyZTMifSwiaWF0IjoxNzc3OTg3NTI3LCJleHAiOjE3ODA1Nzk1Mjd9.Lbn6Vq08SrT8e-0iLE_2bpBpX7pLZWA0_z8biG13WQk
+    enabled: true
+  - key: RIDER_TOKEN
+    value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI2NjRlYTRhNy1lZTVkLTRjNjktYjVjNy0xNzlhNzNhODIzYjIiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiI2NjRlYTRhNy1lZTVkLTRjNjktYjVjNy0xNzlhNzNhODIzYjIiLCJlbnRpdHlUeXBlIjoiUklERVIiLCJlbnRpdHlJZCI6IjQxMGQzM2E0LTIyMWMtNDYwZC1iODQ2LTkwMDc0Yzk3NWNlYSJ9LCJpYXQiOjE3NzkwOTU1NTYsImV4cCI6MTc4MTY4NzU1Nn0.EQd8b_3ABeUtsvWOML59qASsL_bWL2P7hikKuUaAiYk
+    enabled: true
+  - key: cFareEstimateId
+    value: feacb5ca-bcc7-4a2d-b081-c255166a7d2b
+    enabled: true
+  - key: cAmountDue
+    value: "3"
+    enabled: true
+  - key: cTripId
+    value: 4b3e8df0-b34e-4cac-88c2-395f52d416df
+    enabled: true
+  - key: tripRequestId
+    value: e5dc2cf8-1ef3-4913-b1a7-5ca4453c022b
+    enabled: true
+  - key: riderId
+    value: 410d33a4-221c-460d-b846-90074c975cea
+    enabled: true
+  - key: ""
+    value: ""
+    enabled: true
+  - key: testVar
+    value: ""
+    enabled: true
+  - key: tripId
+    value: ""
+    enabled: true
+  - key: fareEstimateId
+    value: ""
+    enabled: true
+createdAt: 2026-05-22T09:15:23.000Z
+updatedAt: 2026-06-01T10:39:44.000Z

@@ -1,0 +1,31 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/payment/collect/cash"
+method: POST
+headers:
+  Authorization: "{{cDriver_Token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "amount": {{cAmountDue}}
+    }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Missing tripNew object should not be accepted\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should show validation error for missing trip object\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.include(\"trip\");\r
+
+      });"
+    language: text/javascript
+order: 3000

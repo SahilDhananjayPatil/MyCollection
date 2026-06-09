@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/device/token/rider/unregister?deviceId=aabbcc1122das
+method: DELETE
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+queryParams:
+  deviceId: aabbcc1122das
+auth:
+  type: noauth
+order: 3000

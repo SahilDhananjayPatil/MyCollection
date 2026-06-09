@@ -1,0 +1,61 @@
+$kind: http-request
+url: "{{baseUrl}}/driver/location/update"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+body:
+  type: json
+  content: |-
+    {
+        "lat": -999.99,
+        "lng": -888.88,
+         "accuracy": 8.5,
+        "tripId": null
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Both lat and lng out of range should be rejected\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should validate negative extreme coordinates\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    var msg = jsonData.message.toLowerCase();\r
+
+      \r
+
+      \    pm.expect(msg).to.satisfy(function (text) {\r
+
+      \        return (\r
+
+      \            text.includes(\"lat\") &&\r
+
+      \            text.includes(\"lng\") &&\r
+
+      \            (\r
+
+      \                text.includes(\"range\") ||\r
+
+      \                text.includes(\"invalid\") ||\r
+
+      \                text.includes(\"-90\") ||\r
+
+      \                text.includes(\"-180\")\r
+
+      \            )\r
+
+      \        );\r
+
+      \    });\r
+
+      });"
+    language: text/javascript
+order: 6000

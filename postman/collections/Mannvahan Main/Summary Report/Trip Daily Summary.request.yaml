@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/trips_new/summary/daily
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+order: 1000

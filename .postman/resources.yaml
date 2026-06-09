@@ -1,10 +1,19 @@
-# Use this workspace to collaborate
 workspace:
   id: b543f176-eccb-433c-a9b2-06976664537e
-
 localResources:
   collections:
     - ..\A. Mannvahan Smoke Testing.postman_collection.json
     - ..\Functional Test Cases.postman_collection.json
+    - ../postman/collections/A. Mannvahan Smoke Testing
+    - ../postman/collections/Functional Test Cases
+    - ../postman/collections/My Negative Testing
+    - ../postman/collections/Mannvahan Main
+    - ../postman/collections/Mannvahan Sahil
   environments:
     - ..\QA.postman_environment.json
+    - ../postman/environments/QA.environment.yaml
+cloudResources:
+  collections:
+    ../postman/collections/Functional Test Cases: 52790184-fd0fa075-d747-4280-8632-6768ccb9e14e
+  environments:
+    ../postman/environments/QA.environment.yaml: 52790184-7f866327-23e9-4d44-9022-db84d24bd4fe

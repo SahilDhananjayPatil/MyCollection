@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/drivers_new/c21a10e5-a920-44f9-b1f0-23f4abff0c7c/is_active
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 2000

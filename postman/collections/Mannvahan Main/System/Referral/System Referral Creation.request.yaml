@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/referrals
+method: POST
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+body:
+  type: json
+  content: |-
+    {
+        "code": "ABCDEF",
+        "ownerType": "DRIVER",
+        "ownerId": "cdb41143-338b-4f00-a364-3601f1b5de7b"
+    }
+auth:
+  type: noauth
+order: 1000

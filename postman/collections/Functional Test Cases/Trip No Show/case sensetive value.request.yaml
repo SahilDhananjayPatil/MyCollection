@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        // "status": "ACCEPTED"
+        // "status": "PICKED"
+        // "status": "DROPPED"
+        "status": "no_show"
+      }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Case sensitivity validation\", function () {\r
+
+      \    pm.response.to.have.status(200); // depends on backend design\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should handle status format properly\", function () {\r
+
+      \    var jsonData = pm.response.json();\r
+
+      \    pm.expect(jsonData.status || jsonData.message).to.exist;\r
+
+      });"
+    language: text/javascript
+order: 5000

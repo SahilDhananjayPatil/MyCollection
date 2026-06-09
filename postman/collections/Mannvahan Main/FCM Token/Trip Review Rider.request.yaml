@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/device/token/rider/register
+method: POST
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "fcmToken": "eXx0...",
+      "deviceId": "aabbcc1122",
+      "platform": "ANDROID",
+      "city": "DHULE",
+      "appVersion": "2.4.1"
+    }
+auth:
+  type: noauth
+order: 1000

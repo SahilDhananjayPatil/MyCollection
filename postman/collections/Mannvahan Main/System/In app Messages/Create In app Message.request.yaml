@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/in-app-messages
+method: POST
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+        "recipientId": "6f8fd201-f19d-47b8-b0c6-26da19d0b61a",
+        "recipientType": "RIDER",
+        "title": "10% OFF 🎉",
+        "body": "Trial Offer, get 10% off for limited time. update the app now!",
+        "category": "PROMOTIONAL",
+        "referenceType": "CAMPAIGN",
+        "referenceId": "11111111-1111-1111-1111-111111111111"
+    }
+auth:
+  type: noauth
+order: 1000

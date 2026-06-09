@@ -1,0 +1,33 @@
+$kind: http-request
+url: https://dummyjson.com/auth/login
+method: POST
+headers:
+  x-api-key: free_user_3Dc4P9K4gcBrqT7EkYQnHtGJIFk
+body:
+  type: json
+  content: "{\r
+
+    \  \"username\": \"emilys\",\r
+
+    \  \"password\": \"emilyspass\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      \r
+
+      pm.environment.set(\r
+
+      \   \"mytoken\",\r
+
+      \   response.accessToken\r
+
+      );\r
+
+      \r
+
+      console.log(\"Token Saved\");"
+    language: text/javascript
+order: 3000

@@ -1,0 +1,111 @@
+$kind: http-request
+url: https://reqres.in/api/register
+method: POST
+headers:
+  x-api-key: free_user_3Dc4P9K4gcBrqT7EkYQnHtGJIFk
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\":\"sahil@gmail.com\",\r
+
+    \    \"password\":\"12345\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      \r
+
+      \r
+
+      // =====================================\r
+
+      // STATUS CODE\r
+
+      // =====================================\r
+
+      pm.test(\"Status code should be 400\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      \r
+
+      // =====================================\r
+
+      // ERROR FIELD SHOULD EXIST\r
+
+      // =====================================\r
+
+      pm.test(\"Error field should exist\", function () {\r
+
+      \    pm.expect(response.error).to.not.be.undefined;\r
+
+      });\r
+
+      \r
+
+      \r
+
+      // =====================================\r
+
+      // ERROR SHOULD BE STRING\r
+
+      // =====================================\r
+
+      pm.test(\"Error should be string\", function () {\r
+
+      \    pm.expect(response.error).to.be.a(\"string\");\r
+
+      });\r
+
+      \r
+
+      \r
+
+      // =====================================\r
+
+      // ERROR MESSAGE VALIDATION\r
+
+      // =====================================\r
+
+      pm.test(\"Proper error message should come\", function () {\r
+
+      \r
+
+      \    pm.expect(response.error)\r
+
+      \        .to.include(\"Missing\");\r
+
+      \r
+
+      });\r
+
+      \r
+
+      \r
+
+      // =====================================\r
+
+      // RESPONSE TIME\r
+
+      // =====================================\r
+
+      pm.test(\"Response time should be below 3000ms\", function () {\r
+
+      \r
+
+      \    pm.expect(pm.response.responseTime)\r
+
+      \        .to.be.below(3000);\r
+
+      \r
+
+      });"
+    language: text/javascript
+order: 1000

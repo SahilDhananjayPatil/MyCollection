@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/login-events/driver/3c610309-9919-4af6-9242-c0d6d80308d3?page=0&size=10
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+queryParams:
+  page: "0"
+  size: "10"
+body:
+  type: json
+  content: |-
+    {
+        "lat": 20.920210135657896,
+        "lng": 74.7555409718611 
+    }
+auth:
+  type: noauth
+order: 9000

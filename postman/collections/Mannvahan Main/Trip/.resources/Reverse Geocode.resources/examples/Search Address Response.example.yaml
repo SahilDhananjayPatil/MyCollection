@@ -1,0 +1,42 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/addresses/search?name=aad
+  method: GET
+  headers:
+    Authorization: "{{RIDER_TOKEN}}"
+    Content-Type: application/json
+  queryParams:
+    name: aad
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Tue, 18 Mar 2025 18:17:24 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      [
+          {
+              "id": "5e152522-c845-4a0c-b504-7f81f2703af2",
+              "name": "The Hasti Co-Operative Bank Ltd.",
+              "address": "1350, Near AADITYA VARDHAMAN, Lane No- 5, Dhule",
+              "geolocation": {
+                  "lat": 20.90532869999999,
+                  "lng": 74.7788266
+              }
+          },
+          {
+              "id": "71568c25-3680-4211-aaae-1abcc5e68d30",
+              "name": "Aadishakti Kanushri Primary School.",
+              "address": "10, Shaligram Pingale Rd Anand Nagar, Shaligram Pingale Road, Anand Nagar, Adarsh Colony, Dhule",
+              "geolocation": {
+                  "lat": 20.9115266,
+                  "lng": 74.7632345
+              }
+          }
+      ]
+order: 1000

@@ -1,0 +1,25 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/trips_new/b4c6e89a-67f9-4a04-9a1e-a971af89e1dd/status
+method: PUT
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        // "status": "ACCEPTED"
+        // "status": "PICKED"
+        // "status": "DROPPED"
+        "status": "CANCELLED",
+        "reason": "Driver cancelled due to traffic",
+        "locationContext": {
+          "location": {
+            "lat": 20.9063,
+            "lng": 74.7698
+          },
+          "capturedAt": 1743065400000,
+          "accuracy": 10.5
+        }
+      }
+order: 11000

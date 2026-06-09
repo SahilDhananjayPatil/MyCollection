@@ -1,0 +1,33 @@
+$kind: http-request
+url: https://reqres.in/api/register
+method: POST
+headers:
+  x-api-key: free_user_3Dc4P9K4gcBrqT7EkYQnHtGJIFk
+body:
+  type: json
+  content: "{\r
+
+    \   \"email\": \"eve.holt@reqres.in\",\r
+
+    \   \"password\": \"pistol\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "const response = pm.response.json();\r
+
+      \r
+
+      pm.environment.set(\r
+
+      \    \"token\",\r
+
+      \    response.token\r
+
+      );\r
+
+      \r
+
+      console.log(\"Token Saved:\", response.token);"
+    language: text/javascript
+order: 1000

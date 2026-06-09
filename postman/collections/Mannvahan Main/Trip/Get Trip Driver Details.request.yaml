@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/api/v1/trips_new/f900083e-0bb8-4e06-91f4-684bde7383f6/driver_details
+method: GET
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+order: 17000

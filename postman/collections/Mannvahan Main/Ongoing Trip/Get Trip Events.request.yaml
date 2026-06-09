@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://{{HOST}}/v1/trips_new/e96cff39-7b44-4c9c-9f8c-be88b5f9be04/events
+method: GET
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+order: 3000

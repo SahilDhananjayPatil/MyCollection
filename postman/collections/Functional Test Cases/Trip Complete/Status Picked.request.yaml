@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/{{cTripId}}/status"
+method: PUT
+headers:
+  Authorization: "{{cDriver_Token}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        // "status": "ACCEPTED"
+        // "status": "PICKED"
+        // "status": "DROPPED"
+        "status": "PICKED"  
+    }
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Invalid transition: PICKED to COMPLETED should not be allowed\", function () {\r
+
+      \    pm.response.to.have.status(400);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Should show business rule violation for invalid status transition\", function () {\r
+
+      \    var msg = pm.response.json().message.toLowerCase();\r
+
+      \    pm.expect(msg).to.include(\"complete\");\r
+
+      });"
+    language: text/javascript
+order: 3000

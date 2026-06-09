@@ -1,0 +1,35 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/register"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "registeredEmail": "{{randomEmail}}"
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: "// Generate random number\r
+
+      const randomNum = Math.floor(Math.random() * 100000);\r
+
+      \r
+
+      // Create random email\r
+
+      const randomEmail = `sahil${randomNum}@gmail.com`;\r
+
+      \r
+
+      // Store in environment variable\r
+
+      pm.environment.set(\"randomEmail\", randomEmail);\r
+
+      \r
+
+      console.log(\"Generated Email:\", randomEmail);"
+    language: text/javascript
+examples: ./.resources/User Registration Copy.resources/examples
+order: 1000

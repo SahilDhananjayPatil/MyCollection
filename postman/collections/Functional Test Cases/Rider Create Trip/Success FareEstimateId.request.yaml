@@ -1,0 +1,74 @@
+$kind: http-request
+description: |-
+  Generated from cURL: curl -X POST http://localhost:8080/api/location/add \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjNTE3M2ViZC02MWE5LTQxZjAtODI3OS02N2Q0OTlmMGUwNmQifQ.tniilT4BpOIP_mfGs7sMsEIuV4wsJcV1ZeA3rkdDLz0" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "New Location",
+    "latitude": 12.9715987,
+    "longitude": 77.594566
+  }'
+url: "{{baseUrl}}/trips_new"
+method: POST
+headers:
+  Authorization: "{{RIDER_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "fareEstimateNew": {
+            "id": "{{cFareEstimateId}}"
+        }
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: "// let flow = pm.environment.get(\"flow\");\r
+
+      \r
+
+      // if (flow === \"rider_cancel\") {\r
+
+      \r
+
+      //     pm.execution.setNextRequest(\"rider_cancel\");\r
+
+      \r
+
+      // }\r
+
+      // else if (flow === \"driver_cancel\") {\r
+
+      \r
+
+      //     pm.execution.setNextRequest(\"driver_cancel\");\r
+
+      \r
+
+      // }\r
+
+      // else if (flow === \"trip_complete\") {\r
+
+      \r
+
+      //     pm.execution.setNextRequest(\"trip_complete\");\r
+
+      \r
+
+      // }\r
+
+      // else {\r
+
+      \r
+
+      //     pm.execution.setNextRequest(null);\r
+
+      \r
+
+      // }\r
+
+      // pm.execution.setNextRequest(\"Driver Status Update\");"
+    language: text/javascript
+order: 7000

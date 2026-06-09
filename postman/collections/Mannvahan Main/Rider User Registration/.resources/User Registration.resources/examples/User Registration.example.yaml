@@ -1,0 +1,38 @@
+$kind: http-example
+request:
+  url: http://localhost:8080/api/v1/auth/register
+  method: POST
+  headers:
+    Authorization: "{{SYSTEM_TOKEN}}"
+  body:
+    type: json
+    content: |-
+      {
+          "registeredEmail": "jayeshpawar363@gmail.com"
+      }
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJmYzIyZmM5NC00MDExLTQ2MzgtYTE2Yi02ZmYzMjczYTIzOGYiLCJhdXRoVXNlciI6eyJ1c2VySWQiOiJmYzIyZmM5NC00MDExLTQ2MzgtYTE2Yi02ZmYzMjczYTIzOGYiLCJlbnRpdHlUeXBlIjoiR1VFU1QiLCJlbnRpdHlJZCI6bnVsbH0sImlhdCI6MTc0NDM1MDA2OCwiZXhwIjoxNzQ2OTQyMDY4fQ.BieMUqsIM3PBh63gfLZGdMT47NDfngUuGLbay9U-zW0
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Date: Fri, 11 Apr 2025 05:41:08 GMT
+    Keep-Alive: timeout=60
+    Connection: keep-alive
+  body:
+    type: json
+    content: |-
+      {
+          "id": "fc22fc94-4011-4638-a16b-6ff3273a238f",
+          "registeredEmail": "jayeshpawar363@gmail.com",
+          "registeredMobile": null,
+          "emailLogin": false,
+          "mobileLogin": false,
+          "mobileVerified": false,
+          "emailVerified": false,
+          "lastLoginTime": null,
+          "createdAt": "2025-04-11T05:41:08.00565",
+          "updatedAt": "2025-04-11T05:41:07.795581"
+      }
+order: 1000

@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/driver_profile
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  "": ""
+auth:
+  type: noauth
+order: 4000

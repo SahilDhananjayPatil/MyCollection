@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/referrals/id-by-code?code=ABCDE
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  code: ABCDE
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+order: 3000

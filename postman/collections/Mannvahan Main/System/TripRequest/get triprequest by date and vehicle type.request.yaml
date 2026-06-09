@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/trip_requests?date=2026-01-06&size=20&page=0&vehicleType=BIKE
+method: GET
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  "": ""
+queryParams:
+  date: 2026-01-06
+  size: "20"
+  page: "0"
+  vehicleType: BIKE
+auth:
+  type: noauth
+order: 2000

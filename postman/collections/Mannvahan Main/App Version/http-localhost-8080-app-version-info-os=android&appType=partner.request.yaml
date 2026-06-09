@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8080/app/version-info?os=android&appType=partner
+description: |
+  Generated from cURL: curl -v "http://localhost:8080/app/version-info?os=android&appType=partner"
+url: http://{{HOST}}/app/version-info?os=android&appType=partner
+method: GET
+queryParams:
+  os: android
+  appType: partner
+order: 1000

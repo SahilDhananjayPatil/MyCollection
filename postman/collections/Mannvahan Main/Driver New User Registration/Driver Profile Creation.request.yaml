@@ -1,0 +1,20 @@
+$kind: http-request
+url: https://{{HOST}}/v1//driver_profile
+method: POST
+headers:
+  Authorization: "{{USER_TOKEN}}"
+body:
+  type: json
+  content: |-
+    {
+      "name": "Dipak Jadhav",
+      "contactNumber": "8275124518",
+      "gender": "MALE",
+      "dateOfBirth": "28-10-1994",
+      "profilePhoto": "http://example.com/photo.jpg",
+      "permanentAddress": "30, Opp Priti Sudhaji School, Pavan Nagar, Dhule Maharashtra 424001"
+    }
+auth:
+  type: noauth
+examples: ./.resources/Driver Profile Creation.resources/examples
+order: 2000

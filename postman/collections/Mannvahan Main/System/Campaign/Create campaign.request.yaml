@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://{{HOST}}/api/v1/system/campaigns
+method: POST
+headers:
+  Authorization: "{{SYSTEM_TOKEN}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |
+    {
+      "name": "morning_campaign",
+      "title": "Start Your Day with Mannvahan ☀️",
+      "body": "Early morning rides now available at discounted fares.",
+      "recipientType": "RIDER",
+      "channel": "IN_APP",
+      "startTime": "2026-04-18T09:00:00"
+    }
+auth:
+  type: noauth
+order: 1000

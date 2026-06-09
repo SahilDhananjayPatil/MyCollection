@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/auth/me
+method: GET
+headers:
+  x-api-key: free_user_3Dc4P9K4gcBrqT7EkYQnHtGJIFk
+  Authorization: Bearer {{mytoken}}
+order: 4000

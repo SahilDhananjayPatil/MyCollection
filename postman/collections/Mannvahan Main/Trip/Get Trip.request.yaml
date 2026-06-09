@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{baseUrl}}/trips_new/9067498e-2ef8-4b4a-98fa-a3159e94d875"
+method: GET
+headers:
+  Authorization: "{{DRIVER_TOKEN}}"
+  Content-Type: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{RIDER_TOKEN}}"
+order: 12000
