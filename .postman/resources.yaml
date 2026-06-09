@@ -1,0 +1,10 @@
+# Use this workspace to collaborate
+workspace:
+  id: b543f176-eccb-433c-a9b2-06976664537e
+
+localResources:
+  collections:
+    - ..\A. Mannvahan Smoke Testing.postman_collection.json
+    - ..\Functional Test Cases.postman_collection.json
+  environments:
+    - ..\QA.postman_environment.json
